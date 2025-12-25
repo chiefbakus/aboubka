@@ -1,0 +1,143 @@
+.container {
+  display: grid;
+  grid-template-columns: repeat(32, 1fr);
+  grid-template-rows: repeat(32, 1fr);
+  gap: 25px;
+  
+}
+
+.card-1 {
+  position: relative;
+  grid-area: 12/13/21/5;
+  border-top: solid rgb(52, 174, 153) 3px ;
+  box-shadow: 0px  5px 6px 1px rgb(212, 213, 209);
+}
+
+.card-2 {
+  position: relative;
+  grid-area: 12/29/21/21;
+  border-top: solid rgb(28, 155, 193) 3px;
+  box-shadow: 3px 3px 3px 3px rgb(212, 213, 209);
+}
+
+.card-3 {
+  position: relative;
+  grid-area: 7/13/16/21;
+  border-top: solid red 3px;
+  box-shadow: 0px  5px 6px 1px rgb(212, 213, 209);
+
+}
+
+.bbh-bartle-regular {
+  font-family: "BBH Bartle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  margin-left: 25px;
+  opacity: 70%;
+  margin-bottom: 0px;
+}
+.alumni-sans-pinstripe-regular {
+  font-family: "Alumni Sans Pinstripe", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.alumni-sans-pinstripe-regular-italic {
+  font-family: "Alumni Sans Pinstripe", sans-serif;
+  font-weight: 10;
+  font-style: italic;
+  font-size: 31px;
+  opacity: 40%;
+}
+
+.bbh-bartle-regular2 {
+  font-family: "BBH Bartle", sans-serif;
+  font-style: normal;
+  opacity: 70%;
+}
+.paragraph{
+  text-align: center;
+}
+.two{
+  font-weight: 900;
+  font-size: 30px;
+  margin-top: 0px;
+  margin-bottom: 8px;
+}
+
+.three{
+  opacity: 55%;
+  font-size: 15px;
+  margin-top: 0px;
+}
+
+.one{
+  margin-bottom: 8px;
+}
+
+.card-3 p{
+  font-family: "BBH Bartle", sans-serif;
+  opacity: 35%;
+  font-size: 15px;
+  margin-left: 25px;
+  margin-top: 5px;
+}
+
+.card-3 img{
+  position: absolute;
+  left: 240px;
+  width: 50px;
+  height: 50px;
+}
+.card-4 {
+  position: relative;
+  grid-area: 16/13/25/21;
+  border-top: solid rgb(255, 204, 53) 4px;
+  box-shadow: 0px  5px 6px 1px rgb(212, 213, 209);
+}
+
+.card-2 p{
+  font-family: "BBH Bartle", sans-serif;
+  opacity: 35%;
+  font-size: 15px;
+  margin-left: 25px;
+  margin-top: 5px;
+}
+
+.card-2 img{
+    position: absolute;
+  left: 240px;
+  width: 50px;
+  height: 50px;
+}
+
+.card-4 p{
+  font-family: "BBH Bartle", sans-serif;
+  opacity: 35%;
+  font-size: 15px;
+  margin-left: 25px;
+  margin-top: 5px;
+}
+
+.card-4 img{
+    position: absolute;
+  left: 240px;
+  width: 50px;
+  height: 50px;
+}
+
+.card-1 p{
+  font-family: "BBH Bartle", sans-serif;
+  opacity: 35%;
+  font-size: 15px;
+  margin-left: 25px;
+  margin-top: 5px;
+}
+
+.card-1 img{
+    position: absolute;
+  left: 240px;
+  width: 50px;
+  height: 50px;
+}
